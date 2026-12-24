@@ -26,10 +26,8 @@ final class Displays {
         double x = p.x(), y = p.y(), z = p.z(), sx = p.sx(), sy = p.sy(), sz = p.sz();
         boolean chest = state.getBlock() instanceof AbstractChestBlock<?>;
         BlockState shownState = state;
-       if (state.getBlock() instanceof LiquidBlock) {
-    shownState = (state.getFluidState().is(FluidTags.LAVA)
-            ? Blocks.ORANGE_CONCRETE
-            : Blocks.LIGHT_BLUE_CONCRETE).defaultBlockState();
+    if (state.getBlock() instanceof LiquidBlock) {
+    shownState = Blocks.GLASS.defaultBlockState();
     sy *= state.getFluidState().getOwnHeight();
 }
         String kind, content;
