@@ -201,10 +201,11 @@ public class Resizer implements ModInitializer {
                             return 1;
                         })))));
 
-        ServerTickEvents.END_SERVER_TICK.register(server -> {
-            Builds.tick(server);
-            Live.tick(server);
-        });
+       ServerTickEvents.END_SERVER_TICK.register(server -> {
+    Builds.tick(server);
+    Live.tick(server);
+    Beam.tickPlaced();
+});
         ServerLifecycleEvents.SERVER_STARTED.register(Live::load);
         ServerPlayConnectionEvents.DISCONNECT.register((handler, server) -> Builds.forget(handler.player));
         ServerLifecycleEvents.SERVER_STOPPING.register(server -> Builds.forgetAll());
