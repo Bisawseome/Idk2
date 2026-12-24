@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "resizer",
+  "version": "${version}",
+  "name": "Build Resizer",
+  "description": "Select a build, shrink or grow it, and place it with accurate collisions.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.resizer.Resizer"],
+    "client": ["dev.resizer.client.ResizerClient"]
+  },
+  "mixins": ["resizer.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

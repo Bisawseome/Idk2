@@ -1,0 +1,12 @@
+{
+  "item.resizer.wand": "Resizer Wand",
+  "block.resizer.shrink_ray": "Shrink Ray",
+  "item.resizer.ray_gun": "Handheld Shrink Ray",
+  "item.resizer.live_wand": "Live Resizer Wand",
+  "block.resizer.scaled": "Resized Build",
+  "key.resizer.shrink": "Shrink build",
+  "key.resizer.grow": "Grow build",
+  "key.resizer.rotate": "Rotate build",
+  "key.resizer.undo": "Undo",
+  "key.resizer.menu": "Resizer menu"
+}
