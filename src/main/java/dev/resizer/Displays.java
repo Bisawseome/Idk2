@@ -26,11 +26,12 @@ final class Displays {
         double x = p.x(), y = p.y(), z = p.z(), sx = p.sx(), sy = p.sy(), sz = p.sz();
         boolean chest = state.getBlock() instanceof AbstractChestBlock<?>;
         BlockState shownState = state;
-        if (state.getBlock() instanceof LiquidBlock) {
-            shownState = (state.getFluidState().is(FluidTags.LAVA) ? Blocks.ORANGE_STAINED_GLASS
-                    : Blocks.LIGHT_BLUE_STAINED_GLASS).defaultBlockState();
-            sy *= state.getFluidState().getOwnHeight();
-        }
+       if (state.getBlock() instanceof LiquidBlock) {
+    shownState = (state.getFluidState().is(FluidTags.LAVA)
+            ? Blocks.ORANGE_CONCRETE
+            : Blocks.LIGHT_BLUE_CONCRETE).defaultBlockState();
+    sy *= state.getFluidState().getOwnHeight();
+}
         String kind, content;
         if (chest) {
             // An item display is centred on its position.
