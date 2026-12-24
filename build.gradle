@@ -15,7 +15,7 @@ dependencies {
     implementation "net.fabricmc:fabric-loader:${project.loader_version}"
     implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
-    modImplementation "maven.modrinth:cxwMAgWQ:zeIxuRR0"
+    modApi "maven.modrinth:cxwMAgWQ:zeIxuRR0"
 }
 
 
