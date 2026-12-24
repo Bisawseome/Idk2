@@ -70,7 +70,12 @@ public class RayBlock extends Block implements EntityBlock {
             if (world.getGameTime() % 4 != 0) return;
             Direction facing = current.getValue(FACING);
             Vec3 dir = new Vec3(facing.getStepX(), facing.getStepY(), facing.getStepZ());
-            Beam.fire((ServerLevel) world, Vec3.atCenterOf(pos).add(dir.scale(0.75)), dir, current.getValue(GROW), null);
+           Beam.firePlaced(
+        (ServerLevel) world,
+        Vec3.atCenterOf(pos).add(dir.scale(0.75)),
+        dir,
+        current.getValue(GROW)
+);
         };
     }
 }
