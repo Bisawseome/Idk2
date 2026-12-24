@@ -12,7 +12,7 @@
   },
   "mixins": ["resizer.mixins.json"],
   "depends": {
-    "pehkui": "*"
+    "pehkui-rebuilt": "*"
     "fabricloader": ">=0.19.5",
     "minecraft": "~26.3",
     "java": ">=25",
